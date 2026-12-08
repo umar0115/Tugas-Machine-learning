@@ -18,5 +18,3 @@ Kumpulan notebook praktikum Modul Machine Learning, satu notebook per bab, dan m
 | `Praktikum_12.ipynb` | Bab 12 Neural Network (MLP) |
 | `Praktikum_13.ipynb` | Bab 13 CNN dan Transfer Learning |
 | [`mini-projek-bab14/`](mini-projek-bab14) | Bab 14 Mini Project End-to-End (notebook, skrip, aplikasi Streamlit) |
-
-Catatan: `Praktikum_2` dan `Praktikum_3` memiliki "Praktikum 3" tambahan yang menduplikasi Praktikum 2 (dijelaskan di notebook masing-masing).
