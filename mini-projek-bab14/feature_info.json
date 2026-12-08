@@ -1,0 +1,77 @@
+{
+  "nama_model": "Decision Tree",
+  "fitur": [
+    "age",
+    "workclass",
+    "education-num",
+    "marital-status",
+    "occupation",
+    "capital-gain",
+    "capital-loss",
+    "hours-per-week"
+  ],
+  "kategori": {
+    "workclass": [
+      "Federal-gov",
+      "Local-gov",
+      "Never-worked",
+      "Private",
+      "Self-emp-inc",
+      "Self-emp-not-inc",
+      "State-gov",
+      "Without-pay"
+    ],
+    "marital-status": [
+      "Divorced",
+      "Married-AF-spouse",
+      "Married-civ-spouse",
+      "Married-spouse-absent",
+      "Never-married",
+      "Separated",
+      "Widowed"
+    ],
+    "occupation": [
+      "Adm-clerical",
+      "Armed-Forces",
+      "Craft-repair",
+      "Exec-managerial",
+      "Farming-fishing",
+      "Handlers-cleaners",
+      "Machine-op-inspct",
+      "Other-service",
+      "Priv-house-serv",
+      "Prof-specialty",
+      "Protective-serv",
+      "Sales",
+      "Tech-support",
+      "Transport-moving"
+    ]
+  },
+  "rentang": {
+    "age": {
+      "min": 17.0,
+      "max": 90.0,
+      "median": 37.0
+    },
+    "education-num": {
+      "min": 1.0,
+      "max": 16.0,
+      "median": 10.0
+    },
+    "hours-per-week": {
+      "min": 1.0,
+      "max": 99.0,
+      "median": 40.0
+    },
+    "capital-gain": {
+      "min": 0.0,
+      "max": 99999.0,
+      "median": 0.0
+    },
+    "capital-loss": {
+      "min": 0.0,
+      "max": 4356.0,
+      "median": 0.0
+    }
+  }
+}

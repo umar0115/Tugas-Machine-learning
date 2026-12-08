@@ -1,0 +1,54 @@
+{
+  "terbaik": "Decision Tree",
+  "n_data": 48842,
+  "metrik": {
+    "Decision Tree": {
+      "f1_cv": 0.674,
+      "f1": 0.684,
+      "recall": 0.854,
+      "precision": 0.57,
+      "akurasi": 0.811,
+      "roc_auc": 0.91,
+      "pr_auc": 0.762,
+      "interpretability": 5,
+      "skor_gabungan": 0.772,
+      "param": "{'min_samples_leaf': 5, 'max_depth': 8}"
+    },
+    "Logistic Regression": {
+      "f1_cv": 0.67,
+      "f1": 0.664,
+      "recall": 0.831,
+      "precision": 0.554,
+      "akurasi": 0.799,
+      "roc_auc": 0.895,
+      "pr_auc": 0.734,
+      "interpretability": 5,
+      "skor_gabungan": 0.769,
+      "param": "{'C': 1}"
+    },
+    "Random Forest": {
+      "f1_cv": 0.699,
+      "f1": 0.7,
+      "recall": 0.843,
+      "precision": 0.598,
+      "akurasi": 0.827,
+      "roc_auc": 0.918,
+      "pr_auc": 0.806,
+      "interpretability": 3,
+      "skor_gabungan": 0.669,
+      "param": "{'n_estimators': 100, 'min_samples_leaf': 5, 'max_depth': None}"
+    },
+    "Gradient Boosting": {
+      "f1_cv": 0.709,
+      "f1": 0.708,
+      "recall": 0.867,
+      "precision": 0.599,
+      "akurasi": 0.829,
+      "roc_auc": 0.928,
+      "pr_auc": 0.831,
+      "interpretability": 2,
+      "skor_gabungan": 0.616,
+      "param": "{'max_iter': 100, 'max_depth': None, 'learning_rate': 0.1}"
+    }
+  }
+}
